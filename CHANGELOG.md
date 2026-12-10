@@ -18,6 +18,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 * Replace dead links to the Raven project pages with mirrored versions.
 * Rename the default branch to `main`.
 * Add a test suite.
+* Run the test suite automatically with GitHub Actions on each push and pull request.
 * Add gem metadata linking to the source code, changelog and bug tracker.
 
 ## [2.0.1] - 2020-06-03
