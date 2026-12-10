@@ -1,5 +1,5 @@
 require 'omniauth'
-require 'cgi'
+require 'cgi/escape'
 require 'base64'
 require 'openssl'
 
