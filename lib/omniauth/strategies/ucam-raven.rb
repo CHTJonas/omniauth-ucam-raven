@@ -128,7 +128,7 @@ module OmniAuth
 
       def wls_response
         # ver, status, msg, issue, id, url, principal, ptags, auth, sso, life, params, kid, signature
-        @wls_response ||= request.params['WLS-Response'].split('!')
+        @wls_response ||= request.params['WLS-Response']&.split('!')
       end
 
       def ptags

@@ -96,7 +96,6 @@ class UcamRavenTest < Minitest::Test
   # Callback phase: malformed or untrustworthy responses
 
   def test_missing_response_fails
-    skip 'Bug: with no WLS-Response parameter, #wls_response calls nil.split, so this fails with the NoMethodError message instead'
     assert_failure 'wls_response_not_present', callback(nil)
   end
 
