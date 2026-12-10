@@ -83,6 +83,17 @@ Each option is fully documented in the [specification](https://w3.charliejonas.c
 
 For additional information, please refer to the [OmniAuth wiki](https://github.com/intridea/omniauth/wiki).
 
+## Development
+
+The test suite uses Minitest. To run it, install the development dependencies and then run the default Rake task:
+
+```sh
+bundle install
+bundle exec rake test
+```
+
+The tests generate an ephemeral RSA key pair for the duration of the test in order to sign WLS responses locally; network access and real Raven keys are not required.
+
 ## License
 
 omniauth-ucam-raven is released under the MIT License.
